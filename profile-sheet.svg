@@ -4,6 +4,7 @@
       <rect x="20" y="18" width="310" height="366" rx="30"/>
     </clipPath>
   </defs>
+  <rect x="1" y="1" width="998" height="548" rx="22" fill="#FCFAF2" stroke="#E4DFD2" stroke-width="2"/>
   <rect x="20" y="18" width="310" height="366" rx="30" fill="#1A1814"/>
   <g clip-path="url(#proof-card)">
     <circle cx="302" cy="80" r="106" fill="#F5CD47"/>
