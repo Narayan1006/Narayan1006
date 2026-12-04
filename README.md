@@ -10,7 +10,7 @@
 
 <sub>02 / PROFILE</sub>
 
-<img src="profile.svg" width="100%" alt="Engineering profile: 343 DSA problems solved, building end-to-end software across AI and backend engineering" />
+<img src="about.svg" width="100%" alt="Engineering profile: 343 DSA problems solved, building end-to-end software across AI and backend engineering" />
 
 ---
 
