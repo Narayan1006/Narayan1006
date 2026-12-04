@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="cover.svg" width="100%" alt="Narayan Singh — software engineer, AI/ML, backend and full-stack" />
+<img src="cover-motion.svg" width="100%" alt="Narayan Singh — software engineer, AI/ML, backend and full-stack" />
 
 [Portfolio](https://narayan-portfolio-zv2k.vercel.app/) · [LinkedIn](https://linkedin.com/in/singhnarayan) · [Codolio](https://codolio.com/profile/Narayan_1006) · [Email](mailto:singhnarayan0866@gmail.com)
 
