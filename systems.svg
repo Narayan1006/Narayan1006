@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-label="Four selected software projects">
+  <rect x="1" y="1" width="488" height="184" rx="18" fill="#FFFDF6" stroke="#E4DFD2" stroke-width="2"/>
+  <rect x="511" y="1" width="488" height="184" rx="18" fill="#FFFDF6" stroke="#E4DFD2" stroke-width="2"/>
+  <rect x="1" y="205" width="488" height="184" rx="18" fill="#FFFDF6" stroke="#E4DFD2" stroke-width="2"/>
+  <rect x="511" y="205" width="488" height="184" rx="18" fill="#FFFDF6" stroke="#E4DFD2" stroke-width="2"/>
+
+  <text x="28" y="42" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C98F00">01 / AI ENGINEERING</text>
+  <text x="28" y="82" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#1A1814">VeriHire AI</text>
+  <text x="28" y="110" font-family="Inter, Arial, sans-serif" font-size="15" fill="#726D62">Evidence-backed hiring, verified beyond the resume.</text>
+  <text x="28" y="151" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#1A1814">3-layer verification · FastAPI · ChromaDB</text>
+
+  <text x="538" y="42" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C98F00">02 / MACHINE LEARNING</text>
+  <text x="538" y="82" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#1A1814">RankSense</text>
+  <text x="538" y="110" font-family="Inter, Arial, sans-serif" font-size="15" fill="#726D62">Offline ranking of 100,000 candidates in ~25s.</text>
+  <text x="538" y="151" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#1A1814">BM25 · PyTorch RankNet · zero network</text>
+
+  <text x="28" y="246" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C98F00">03 / INDUSTRIAL AI</text>
+  <text x="28" y="286" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#1A1814">Factory Digital Twin</text>
+  <text x="28" y="314" font-family="Inter, Arial, sans-serif" font-size="15" fill="#726D62">Forecasting production defects ahead of inspection.</text>
+  <text x="28" y="355" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#1A1814">1.18M parts · 30–75 min early warning</text>
+
+  <text x="538" y="246" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C98F00">04 / ON-DEVICE AI</text>
+  <text x="538" y="286" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" fill="#1A1814">FieldAgent</text>
+  <text x="538" y="314" font-family="Inter, Arial, sans-serif" font-size="15" fill="#726D62">Offline-first assistant for rural healthcare workers.</text>
+  <text x="538" y="355" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#1A1814">Flutter · SQLite · on-device Gemma</text>
+</svg>

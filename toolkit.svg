@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Skills across languages, backend, AI and machine learning, frontend, and tools">
+  <rect x="1" y="1" width="998" height="268" rx="20" fill="#FCFAF2" stroke="#E4DFD2" stroke-width="2"/>
+  <text x="30" y="42" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C98F00">THE TOOLKIT</text>
+  <text x="30" y="82" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1" fill="#726D62">LANGUAGES</text>
+  <text x="205" y="82" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1814">Java · Python · TypeScript · C</text>
+  <line x1="30" y1="99" x2="970" y2="99" stroke="#E4DFD2"/>
+  <text x="30" y="132" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1" fill="#726D62">BACKEND</text>
+  <text x="205" y="132" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1814">Spring Boot · FastAPI · REST APIs · PostgreSQL</text>
+  <line x1="30" y1="149" x2="970" y2="149" stroke="#E4DFD2"/>
+  <text x="30" y="182" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1" fill="#726D62">AI / ML</text>
+  <text x="205" y="182" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1814">PyTorch · RAG · Embeddings · Vector databases</text>
+  <line x1="30" y1="199" x2="970" y2="199" stroke="#E4DFD2"/>
+  <text x="30" y="232" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1" fill="#726D62">BUILD</text>
+  <text x="205" y="232" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1814">React · Git · Docker</text>
+  <circle cx="944" cy="40" r="10" fill="#F5CD47"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Narayan Singh, software engineer in Ghaziabad, India">
+  <rect x="1" y="1" width="998" height="248" rx="26" fill="#FCFAF2" stroke="#E4DFD2" stroke-width="2"/>
+  <circle cx="776" cy="52" r="6" fill="#2F855A"/>
+  <text x="794" y="57" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5" fill="#1A1814">OPEN TO INTERNSHIPS</text>
+  <path d="M518 166 C595 151 725 155 835 164 C791 180 632 185 523 176 Z" fill="#F5CD47"/>
+  <text x="500" y="164" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-5" fill="#1A1814">Narayan Singh</text>
+  <text x="500" y="207" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="21" fill="#726D62">Software Engineer <tspan fill="#C98F00">·</tspan> AI/ML, Backend &amp; Full-stack <tspan fill="#C98F00">·</tspan> Ghaziabad, India</text>
+</svg>
